@@ -19,8 +19,11 @@ live on the web for the whole semester:
    other's work).
 2. **Enable GitHub Pages** — Settings → Pages → Source: **Deploy from a
    branch** → Branch: **`main`**, folder: **`/ (root)`** → Save.
-3. **Wait ~1–2 minutes** for the first build, then visit your live site:
-   `https://[username].github.io/[repo-name]/`
+3. **Wait for the first build** (usually a minute or two, up to 10). Settings →
+   Pages shows "Your site is live at…" when it's ready. Then open your Lab 0
+   page to check it worked:
+   `https://[username].github.io/[repo-name]/labs/lab-00-structure-surface/`
+   (the root address shows your landing page).
 4. **Share your repository URL with the instructor** (however your section
    collects them).
 
@@ -81,8 +84,9 @@ While you work (before pushing), preview a sketch by:
 
 ## If a Live Page Looks Wrong
 
-- **Blank right after enabling Pages:** it's still building — wait a minute,
-  then hard-refresh.
+- **Blank right after enabling Pages:** it's still building. The first build
+  can take up to 10 minutes; check Settings → Pages (or the Actions tab), then
+  hard-refresh.
 - **Works locally, blank when live:** almost always a capitalization mismatch.
   GitHub Pages is case-sensitive — `sketch.js` and `Sketch.js` are different
   files there. Match names exactly.
