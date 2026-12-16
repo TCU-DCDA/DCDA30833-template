@@ -12,6 +12,11 @@ Consider:
 - How does the system reflect something about how you think, move, or organize?
 - What did you discover through the process of building it?
 
+End with the 2-3 questions you most want addressed in feedback (they count toward the 300-500 words):
+
+1. [Question]
+2. [Question]
+
 Remember: This is a *system identity*, not a literal portrait. Focus on behavior, motion, and logic — not representation.
 
 ## Running the Sketch
