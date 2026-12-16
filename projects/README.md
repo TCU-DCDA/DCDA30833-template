@@ -5,7 +5,9 @@ Major creative works for DCDA 30833.
 Each project synthesizes techniques from multiple labs into a cohesive system. Projects include:
 - `index.html` — HTML wrapper to run your sketch
 - `sketch.js` — Your p5.js code
-- `README.md` — Artist statement (300-500 words)
+- `README.md` — Artist statement (300-500 words; the Final Project's goes in `statement.md`, 400-600 words)
+- `reflection.md` — Answers to the project's reflection questions
+- `ai_log.md` — From Project 05 on, required (one line if you used no AI)
 - `assets/` — Images, sounds, data files (if needed)
 - `process/` — Optional documentation of iterations and experiments
 

@@ -24,8 +24,8 @@ live on the web for the whole semester:
    page to check it worked:
    `https://[username].github.io/[repo-name]/labs/lab-00-structure-surface/`
    (the root address shows your landing page).
-4. **Share your repository URL with the instructor** (however your section
-   collects them).
+4. **Turn in each lab and project the same way:** in its D2L dropbox, submit
+   two links, the GitHub URL of its folder and its live URL.
 
 That's it. From now on, anything you push is automatically live — you don't
 touch deployment again.
