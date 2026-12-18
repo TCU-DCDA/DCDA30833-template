@@ -2,14 +2,15 @@
 /* Feel free to customize this to reflect your own aesthetic */
 
 :root {
-  --color-bg: #fafafa;
-  --color-text: #1a1a1a;
-  --color-accent: #0066cc;
-  --color-muted: #666;
-  --color-border: #ddd;
-  --font-body: system-ui, -apple-system, sans-serif;
+  /* Same palette and type as the landing, Labs, and Projects pages */
+  --color-bg: #f4f3ee;
+  --color-text: #1a1a18;
+  --color-accent: #b5322a;
+  --color-muted: #56564f;
+  --color-border: #d8d7cf;
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', monospace;
-  --max-width: 900px;
+  --max-width: 760px;
 }
 
 * {
@@ -35,8 +36,9 @@ header {
 }
 
 header h1 {
-  font-size: 2.5rem;
-  font-weight: 600;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   margin-bottom: 0.25rem;
 }
 
@@ -84,7 +86,7 @@ p {
   padding: 1.5rem;
   background: white;
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 3px;
   text-decoration: none;
   color: inherit;
   transition: border-color 0.2s, box-shadow 0.2s;
@@ -92,7 +94,10 @@ p {
 
 .project-card:hover {
   border-color: var(--color-accent);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.project-card:hover h3 {
+  color: var(--color-accent);
 }
 
 .project-card h3 {
@@ -109,7 +114,7 @@ p {
 
 .project-card.featured {
   border-color: var(--color-accent);
-  background: linear-gradient(to bottom right, white, #f0f7ff);
+  border-left-width: 4px;
 }
 
 /* Lab List */
@@ -142,7 +147,7 @@ p {
   background: var(--color-text);
   color: white;
   text-decoration: none;
-  border-radius: 4px;
+  border-radius: 3px;
   transition: background 0.2s;
 }
 
@@ -168,7 +173,7 @@ footer {
   }
 
   header h1 {
-    font-size: 2rem;
+    font-size: 1.7rem;
   }
 
   .project-grid {
