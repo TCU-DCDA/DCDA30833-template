@@ -23,6 +23,25 @@ Each project synthesizes techniques from multiple labs into a cohesive system. P
 | 06 | Data-Driven System | Labs 10-11 (data mapping) |
 | Final | Expressive Generative System | Full synthesis |
 
+## Starting a Project
+
+Every project already has its folder, with a placeholder `index.html`, and a
+link on the Projects page and on your portfolio. To start one:
+
+1. **Replace the placeholder with a working wrapper.** Copy the `index.html`
+   from `project-01-self-portrait/` over the placeholder. For Project 5, copy
+   it from your Lab 8 folder instead, because that one already loads Tone.js.
+2. **Add your files:** `sketch.js`, `README.md`, `reflection.md` and, from
+   Project 5 on, `ai_log.md`. Put data, images and sounds in `assets/`.
+3. **Preview it with Live Server,** not by double-clicking `index.html`, if
+   your sketch loads any file (see "Running Sketches Locally" in the main
+   `README.md`).
+4. **Push, then open the project's live URL** from the Projects page and from
+   your portfolio. If either shows the placeholder, check that your new
+   `index.html` was committed and pushed.
+
+You don't need to add links: they are already there.
+
 ## Artist Statements
 
 Each project README should address:

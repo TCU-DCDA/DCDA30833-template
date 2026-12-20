@@ -26,6 +26,21 @@ Each lab isolates a single concept and includes:
 | 12 | System Translation | Identity across rewrites |
 | 13 | Failure Harvest | Productive glitch |
 
+## Adding a Lab
+
+Labs 0 and 1 are already here. For each lab after that:
+
+1. **Make its folder,** named like the others: `lab-02-random-without-design/`.
+2. **Copy Lab 1's `index.html` into it** for a working wrapper. For the sound
+   labs (8 and 9), also add the Tone.js `<script>` line the lab gives you.
+3. **Add `sketch.js` and `reflection.md`.**
+4. **Add a link to it in `labs/index.html`,** below the line for Lab 1.
+5. **Push, then open the lab's live URL** from your Labs page to check that the
+   link and the sketch both work.
+
 ## Running Labs
 
-Open any `index.html` in a browser, or use VS Code's Live Server extension.
+To preview a lab before you push, open its folder in VS Code, right-click
+`index.html` and choose **Open with Live Server**. Double-clicking `index.html`
+works only while the sketch loads no files; from Lab 10 on it doesn't (see
+"Running Sketches Locally" in the main `README.md`).
