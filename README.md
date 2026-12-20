@@ -74,11 +74,20 @@ Each folder that contains an `index.html` becomes its own live page:
 
 ## Running Sketches Locally
 
-While you work (before pushing), preview a sketch by:
+There are two ways to preview your work before you push, and they are not the
+same:
 
-1. Opening its folder in VS Code, and
-2. Using the **Live Server** extension (right-click `index.html` → "Open with
-   Live Server"), or just opening `index.html` in your browser.
+- **Opening the file:** double-click `index.html`. The address bar starts
+  with `file://`. This is fine for Lab 0 and for any sketch that is only code.
+- **Running a local server:** in VS Code, install the **Live Server**
+  extension, right-click `index.html` and choose **Open with Live Server**.
+  The address bar starts with `http://127.0.0.1`. The page reloads every time
+  you save.
+
+Use Live Server as your habit from the start. Once a sketch loads a file, such
+as a CSV or JSON data file (from Lab 10), a font or a sound, the browser blocks
+that file when you open the page from `file://`, and the sketch stays blank or
+stops. With Live Server, or on your live GitHub Pages URL, it loads normally.
 
 ---
 
